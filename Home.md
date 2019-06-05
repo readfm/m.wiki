@@ -5,7 +5,7 @@ AUDIO sync sound w gif
 PLAYER human end user  
 GAME player owns it  
 CHOICE a/b choose 1 of 2  
-OPTION c neither;both;nor;either;else add option   
+OPTION c neither;both;nor;either;new  
 THING set of 1s and 0s  
 ADDRESS find thing  
 HASH contentaddress/verify thing  
